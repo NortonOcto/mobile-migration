@@ -1,0 +1,9 @@
+{
+  "name": "Octavia",
+  "displayName": "Octavia",
+  "react-native-google-mobile-ads": {
+    "android_app_id": "ca-app-pub-9499073003646108~3853027557",
+    "ios_app_id": "ca-app-pub-9499073003646108~3853027557",
+    "delay_app_measurement_init": true
+  }
+}
